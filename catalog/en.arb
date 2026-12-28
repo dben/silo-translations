@@ -208670,6 +208670,13 @@
       "web"
     ]
   },
+  "web.settings.ebookEmail.default": "Default",
+  "@web.settings.ebookEmail.default": {
+    "description": "Web: small badge on the saved email address that ebooks go to unless another is picked. In Settings → Email ebooks and in the ebook page's list of addresses.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.settings.ebookEmail.description": "Send ebooks to saved email addresses",
   "@web.settings.ebookEmail.description": {
     "description": "Web: says what Email ebooks does. Shown under its Settings navigation entry and under the access group switch in web admin.",
@@ -208680,6 +208687,20 @@
   "web.settings.ebookEmail.makeDefault": "Make default",
   "@web.settings.ebookEmail.makeDefault": {
     "description": "Web Settings → Email ebooks: button on an address. Makes it the one the ebook page's Email button sends to.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.ebookEmail.maxSize": "Max size (MB)",
+  "@web.settings.ebookEmail.maxSize": {
+    "description": "Web admin, Email settings page, Email ebooks: label of a number box. The largest ebook file that can be emailed, in megabytes.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.ebookEmail.perHour": "Max emails per hour",
+  "@web.settings.ebookEmail.perHour": {
+    "description": "Web admin Access Groups page, group editor, and the list of a group's changes: label of a number box. How many ebooks each account in the group may email in an hour.",
     "x-platforms": [
       "web"
     ]

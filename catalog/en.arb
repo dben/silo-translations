@@ -180344,6 +180344,66 @@
       }
     }
   },
+  "web.detail.ebookEmail.email": "Email",
+  "@web.detail.ebookEmail.email": {
+    "description": "Web ebook page: button (a verb) that emails the book. Shown when the profile has saved no address yet; it opens the settings page where addresses are added.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.ebookEmail.emailTo": "Email to {name}",
+  "@web.detail.ebookEmail.emailTo": {
+    "description": "Web ebook page: button that emails the book to a saved address. {name}: the name the person gave the address, such as Work.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Work"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.ebookEmail.sendFailed": "Couldn’t send to {name}",
+  "@web.detail.ebookEmail.sendFailed": {
+    "description": "Web ebook page: error toast when the book wasn't emailed. Nothing was sent. {name}: the name the person gave the address.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Work"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.ebookEmail.sent": "Sent to {name}",
+  "@web.detail.ebookEmail.sent": {
+    "description": "Web ebook page: toast after the mail server accepted the email with the book. {name}: the name the person gave the address.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Work"
+      }
+    },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.ebookEmail.tooLarge": "Too large to email",
+  "@web.detail.ebookEmail.tooLarge": {
+    "description": "Web ebook page: error toast when the book's file is over the size limit for email.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.detail.ebookEmail.uncertain": "This may not have arrived. Check before sending again.",
+  "@web.detail.ebookEmail.uncertain": {
+    "description": "Web ebook page: warning toast when Silo can't tell whether the email with the book was sent. \"This\" is the email.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.detail.episodeCode": "S{season}E{episode}",
   "@web.detail.episodeCode": {
     "description": "Web: short season and episode code on episode cards and episode rows, for example S01E02 (S = season, E = episode). {season}: the season number, zero-padded to two digits. {episode}: the episode number, zero-padded to two digits.",
@@ -208599,6 +208659,48 @@
         "type": "String"
       }
     },
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.ebookEmail.addresses": "Addresses",
+  "@web.settings.ebookEmail.addresses": {
+    "description": "Web: the email addresses a person saved to send ebooks to. Heading of the list in Settings → Email ebooks; on the ebook page, the accessible name of the button that opens the list and the menu item that leads to that settings page.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.ebookEmail.description": "Send ebooks to saved email addresses",
+  "@web.settings.ebookEmail.description": {
+    "description": "Web: says what Email ebooks does. Shown under its Settings navigation entry and under the access group switch in web admin.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.ebookEmail.makeDefault": "Make default",
+  "@web.settings.ebookEmail.makeDefault": {
+    "description": "Web Settings → Email ebooks: button on an address. Makes it the one the ebook page's Email button sends to.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.ebookEmail.sender.description": "You may need to approve this sender.",
+  "@web.settings.ebookEmail.sender.description": {
+    "description": "Web Settings → Email ebooks: note under Sent from. Some services accept email only from senders their user approved; \"this sender\" is the address shown below.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.ebookEmail.sender.title": "Sent from",
+  "@web.settings.ebookEmail.sender.title": {
+    "description": "Web Settings → Email ebooks: heading above the email address the server sends books from.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.settings.ebookEmail.title": "Email ebooks",
+  "@web.settings.ebookEmail.title": {
+    "description": "Web: name of the feature that sends a book as an email attachment. Page heading and navigation entry in Settings, and in web admin the label of an access group's switch and the name of that setting in the list of a group's changes.",
     "x-platforms": [
       "web"
     ]
